@@ -39,3 +39,8 @@ Green Jellyfish | Default | Eye of Cthulhu
 Pink Jellyfish | Default | Eye of Cthulhu
 Julia Butterfly | Default | Eye of Cthulhu
 Ulysses Butterfly | Default | Eye of Cthulhu
+Zebra Swallowtail Butterfly | Default | Eye of Cthulhu
+Firefly | Default | Eye of Cthulhu
+Firefly | Default | Eye of Cthulhu
+Firefly | Default | Eye of Cthulhu
+Firefly | Default | Eye of Cthulhu
