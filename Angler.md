@@ -41,6 +41,8 @@ Julia Butterfly | Default | Eye of Cthulhu
 Ulysses Butterfly | Default | Eye of Cthulhu
 Zebra Swallowtail Butterfly | Default | Eye of Cthulhu
 Firefly | Default | Eye of Cthulhu
-Firefly | Default | Eye of Cthulhu
-Firefly | Default | Eye of Cthulhu
-Firefly | Default | Eye of Cthulhu
+Black Scorpion | Default | Eye of Cthulhu
+Worm | Default | Eye of Cthulhu
+Glowing Snail | Default | Eye of Cthulhu
+Sluggy | Default | Eye of Cthulhu
+Grubby | Default | Eye of Cthulhu
