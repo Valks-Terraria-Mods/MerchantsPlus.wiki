@@ -4,6 +4,13 @@
 Item | Price | Conditions | Slot
 ---- | ----- | ---------- | ----
 Wood Fishing Pole | 10 S | None | 1
+Reinforced Fishing Pole | 25 S | Slime King | 1
+Fisher of Souls | 1 G | Eye of Cthulhu | 1
+Fiber Glass Fishing Pole | 10 G | Brain of Cthulhu | 1
+Mechanics Rod | 25 G | Skeletron | 1
+Sitting Ducks Fishing Rod | 50 G | Hardmode | 1
+Hotline Fishing Hook | 1 P | 1 Mechanical Boss | 1
+Golden Fishing Rod | 2 P | 2 Mechanical Bosses | 1
 Angler Hat | Default | None | 2
 Angler Vest | Default | None | 3
 Angler Pants | Default | None | 4
