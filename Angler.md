@@ -80,3 +80,16 @@ Gold Butterfly | Default | Skeletron | 26
 Gold Worm | Default | Skeletron | 27
 Gold Grasshopper | Default | Skeletron | 28
 Truffle Worm | Default | Golem Boss | 29
+
+## Projectile
+Projectile | Condition
+---------- | ---------
+Frost Daggerfish | None
+Ice Sickle | Slime King
+Blizzard | Eye of Cthulhu
+Influx Waver | Brain of Cthulhu
+
+## Loot
+Item | Amount
+---- | -----
+Fish | 25
