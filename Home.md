@@ -1,4 +1,11 @@
-All merchants can be found to the right.
+### Dialog
+Custom dialog disabled by default.
+
+### Health
+Custom health disabled by default.
+
+### Size
+Custom sizes disabled by default.
 
 ### Loot
 Loot refers to the items that a merchant drops when they die.
