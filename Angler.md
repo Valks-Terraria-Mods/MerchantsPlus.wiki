@@ -46,3 +46,15 @@ Worm | Default | Eye of Cthulhu
 Glowing Snail | Default | Eye of Cthulhu
 Sluggy | Default | Eye of Cthulhu
 Grubby | Default | Eye of Cthulhu
+Journeyman Bait | Default | Brain of Cthulhu
+Purple Emperor Butterfly | Default | Brain of Cthulhu
+Red Admiral Butterfly | Default | Brain of Cthulhu
+Lightning Bug | Default | Brain of Cthulhu
+Enchanted Nightcrawler | Default | Brain of Cthulhu
+Buggy | Default | Brain of Cthulhu
+Master Bait | Default | Skeletron
+Tree Nymph Butterfly | Default | Skeletron
+Gold Butterfly | Default | Skeletron
+Gold Worm | Default | Skeletron
+Gold Grasshopper | Default | Skeletron
+Truffle Worm | Default | Golem Boss
